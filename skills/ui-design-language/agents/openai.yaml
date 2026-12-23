@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI 设计语言"
+  short_description: "把口语和参考图变成看得见、能试用的界面风格、材质、插画与交互选择"
+  default_prompt: "用 $ui-design-language 把我的描述翻译成直观的设计选择。在同一份内容上展示最容易混淆的效果，让我直接试。"

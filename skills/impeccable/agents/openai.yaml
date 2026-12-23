@@ -1,0 +1,5 @@
+# Modified for the ui_design workflow from Impeccable skill v4.10.0 (Paul Bakaus).
+interface:
+  display_name: "Impeccable"
+  short_description: "Review UX and refine existing interfaces"
+  default_prompt: "Use $impeccable to review this screen for usability issues and prioritize fixes."

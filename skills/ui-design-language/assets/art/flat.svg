@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="450" viewBox="0 0 720 450">
+  <title>晴日划艇到山居</title>
+  <defs>
+    <path id="leaf" d="M0 0q-32-26-31-55Q-2-52 0 0"/>
+    <g id="bloom" fill="#fffbea">
+      <circle cx="0" cy="-8" r="7"/><circle cx="8" cy="-2" r="7"/><circle cx="-8" cy="-2" r="7"/><circle cx="5" cy="7" r="7"/><circle cx="-5" cy="7" r="7"/>
+      <circle r="5.5" fill="#ffb635"/>
+    </g>
+    <g id="poplar">
+      <rect x="-26" y="0" width="52" height="117" rx="26"/>
+      <path d="M0 138V48m0 30-14-13m14 32 12-12" stroke="#103e57" stroke-width="5" fill="none" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <path fill="#8fdcff" d="M0 0h720v450H0z"/>
+  <circle cx="241" cy="117" r="81" fill="#fff36d"/>
+  <path fill="#fffdf4" d="M0 87h42a35 35 0 0 1 53-25c22-50 102-47 112 18q31-5 38 25H0zM391 87q5-27 35-20 9-30 46-25 52-63 103 0 45-7 49 33h96v12z"/>
+  <path fill="#578bf4" d="M0 96l79 65 58-37c15-11 31-11 42 0l105 96L437 98q25-18 48 5l31 33 49-34q23-16 39 0l116 102v82H0z"/>
+  <path fill="#eefafa" d="M381 143l56-45q25-18 48 5l31 33-44-15-17 17-15-11-27 24-7-17zM521 133l44-31q23-16 39 0l39 34-49-21-38 27 1-17z"/>
+  <path fill="#355ed2" d="M0 161q29-40 79-15l71 39 63-15q33-6 59 13l70 53 168-78c54-26 98-12 132-7l78-37v210H0z"/>
+  <path fill="#20b58b" d="M0 78q85 17 128 91 22 34 88 43l99 27 57-13 49-11c134-32 155-74 299-82v147H0z"/>
+  <path fill="#107268" d="M0 176q18-21 46 4 37-8 48 24 21-12 38 13l88 1q73 5 99 34H0z"/>
+  <path fill="#57d5dc" d="M0 245h720v205H0z"/>
+  <path fill="#168db6" d="M0 262h168a10 10 0 0 1 0 20h-33q-9 0-9 8t9 8h35a6 6 0 0 1 0 12H0zM523 263h197v180H499a10 10 0 0 1 0-20h55a14 14 0 0 0 0-28h-48a7 7 0 0 1 0-14h91q11 0 11-11t-11-11H414a10 10 0 0 1 0-20h26q11 0 11-8t-11-8h-68a6 6 0 0 1 0-12h151z"/>
+  <path fill="#c9e955" d="M322 291q5-17 78-30c98-16 137-62 320-55v138l-372-38q-31-3-26-15z"/>
+  <path fill="#168451" d="M322 291q86 21 213-9 77-16 185-8v74l-372-39q-32-3-26-18z"/>
+  <use xlink:href="#poplar" fill="#076352" transform="translate(599 92)"/>
+  <use xlink:href="#poplar" fill="#299e54" transform="translate(655 64) scale(1.28)"/>
+  <use xlink:href="#poplar" fill="#076352" transform="translate(700 117) scale(.94)"/>
+  <use xlink:href="#poplar" fill="#048558" transform="translate(435 156) scale(.82)"/>
+  <g>
+    <path fill="#0f4859" d="M390 271l60-12 143-2 64 8-53 11z"/>
+    <path fill="#fc563e" d="M478 136l98-7 74 132-100 9z"/>
+    <path fill="#fff9db" d="M405 271l73-135 72 134z"/>
+    <path stroke="#123951" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" d="M405 270l73-134 72 134"/>
+    <rect x="450" y="219" width="25" height="51" rx="1" fill="#ed543e"/>
+    <circle cx="468" cy="246" r="2.7" fill="#fff9db"/>
+    <circle cx="481" cy="191" r="11" fill="#174664"/>
+    <path fill="#174664" d="M488 221h24v23h-24z"/>
+    <path stroke="#fff9db" stroke-width="3" d="M500 221v23m-12-11h24"/>
+    <path fill="#9f302f" d="M554 177h19v-46h-19z"/>
+    <path fill="#153953" d="M551 128h25v7h-25z"/>
+  </g>
+  <path fill="#19a861" d="M720 294q-8-52-44-40-34-43-64 14-22-13-41 28z"/>
+  <path fill="none" stroke="#fffbd6" stroke-linecap="round" stroke-width="6" d="M202 260h49m12 0h11m-72 21h19m34 16h35m-114 46h61m127 6h14m-102 22h64m11 0h12m41 22h110"/>
+  <g transform="translate(332 333)">
+    <ellipse cy="21" rx="84" ry="6" fill="#178cb0"/>
+    <path d="M-73-13q64 16 146 0-10 30-38 30h-73q-23 0-35-30z" fill="#ff5639"/>
+    <path d="M-68-9q71-11 137 0-66 12-137 0" fill="#b73639"/>
+    <path stroke="#fffbd6" stroke-width="5" stroke-linecap="round" d="M-8-22L39 24"/>
+    <path d="M23 15l7-7 24 14q1 13-12 14z" fill="#ffbd32"/>
+  </g>
+  <path fill="#0a6b57" d="M0 171q37 38 42 89 64-3 83 74 60-5 101 50 38-13 87 66H0zM720 301q-70-3-83 64-49-23-96 41-41-3-75 44h254z"/>
+  <path fill="#063f4b" d="M720 373q-66 12-75 60-90-51-123 17h198zM0 307q73 23 84 86 85-37 117 57H0z"/>
+  <g fill="#b1eb5b">
+    <use xlink:href="#leaf" transform="translate(546 450)"/>
+    <use xlink:href="#leaf" transform="translate(578 450) scale(-1.1 1.1)"/>
+    <use xlink:href="#leaf" transform="translate(619 450) scale(.82)"/>
+    <use xlink:href="#leaf" transform="translate(688 435) rotate(11)"/>
+    <use xlink:href="#leaf" transform="translate(680 420) scale(-.8 .98)"/>
+  </g>
+  <path stroke="#b1eb5b" stroke-width="5" fill="none" d="M573 450l-6-65m63 65 7-45m36 45 5-92"/>
+  <use xlink:href="#bloom" transform="translate(566 383) scale(1.2)"/>
+  <use xlink:href="#bloom" x="638" y="406"/>
+  <use xlink:href="#bloom" transform="translate(679 354) scale(1.4)"/>
+  <path stroke="#173853" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M300 55q12-4 22 6 6-11 18-13m-4 33q8-4 15 4 6-10 13-10"/>
+</svg>
